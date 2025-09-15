@@ -17,6 +17,12 @@ public class Greeter {
   }
 
   public static void main(String[] args) {
+    // Check if the number of arguments is correct
+    if (args.length < 3) {
+      System.out.println("Please provide three arguments: language country name");
+      System.out.println("Example: java Greeter en US Alice");
+      return;
+    }
     String language = args[0];
     String country = args[1];
     String name = args[2];
